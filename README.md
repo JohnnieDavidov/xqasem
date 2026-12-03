@@ -4,7 +4,7 @@
 
 XQASem is a Python package for extracting predicate-centered question-answer structures from text. It currently includes presets for French, Russian, and Hebrew models hosted on HuggingFace.
 
-This model was developed as part of our research on multilingual QA-based semantic parsing, published at EACL 2026:
+This project was developed as part of our research on multilingual QA-based semantic parsing, published at EACL 2026:
 
 **Effective QA-driven Annotation of Predicate-Argument Relations Across Languages**
 
