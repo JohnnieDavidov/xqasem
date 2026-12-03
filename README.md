@@ -4,7 +4,11 @@
 
 XQASem is a Python package for extracting predicate-centered question-answer structures from text. It currently includes presets for French, Russian, and Hebrew models hosted on HuggingFace.
 
-This package accompanies the paper [Effective QA-Driven Annotation of Predicate-Argument Relations Across Languages](https://aclanthology.org/2026.eacl-long.112/).
+This model was developed as part of our research on multilingual QA-based semantic parsing, published at EACL 2026:
+
+**Effective QA-driven Annotation of Predicate-Argument Relations Across Languages**
+
+**Paper:** [ACL Anthology](https://aclanthology.org/2026.eacl-long.112/) | [arXiv](https://arxiv.org/abs/2602.22865)
 
 ## Installation
 
@@ -121,25 +125,18 @@ If you use this code or the released models, please cite:
 
 ```bibtex
 @inproceedings{davidov-etal-2026-effective,
-    title = "Effective {QA}-Driven Annotation of Predicate{--}Argument Relations Across Languages",
-    author = "Davidov, Jonathan  and
-      Slobodkin, Aviv  and
-      Klein, Shmuel Tomi  and
-      Tsarfaty, Reut  and
-      Dagan, Ido  and
-      Klein, Ayal",
-    editor = "Demberg, Vera  and
-      Inui, Kentaro  and
-      Marquez, Llu{\\'i}s",
-    booktitle = "Proceedings of the 19th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
-    month = mar,
-    year = "2026",
-    address = "Rabat, Morocco",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2026.eacl-long.112/",
-    doi = "10.18653/v1/2026.eacl-long.112",
-    pages = "2484--2502",
-    ISBN = "979-8-89176-380-7"
+  title = "Effective {QA}-Driven Annotation of Predicate{--}Argument Relations Across Languages",
+  author = "Davidov, Jonathan and
+            Slobodkin, Aviv and
+            Klein, Shmuel Tomi and
+            Tsarfaty, Reut and
+            Dagan, Ido and
+            Klein, Ayal",
+  booktitle = "Proceedings of EACL 2026",
+  year = "2026",
+  pages = "2484--2502",
+  url = "https://aclanthology.org/2026.eacl-long.112/",
+  doi = "10.18653/v1/2026.eacl-long.112"
 }
 ```
 
