@@ -119,6 +119,12 @@ python scripts/run_parser.py --lang fr --output outputs/fr.csv
 | Hebrew full model | [`YonatanDavidov/qasem-he-dictalm2-full`](https://huggingface.co/YonatanDavidov/qasem-he-dictalm2-full) | `he` via `spacy-stanza` |
 
 
+## Dataset
+
+The multilingual QASem dataset is available on
+[Hugging Face](https://huggingface.co/datasets/biu-nlp/Multilingual_QASem_Datasets).
+
+
 ## Citation
 
 If you use this code or the released models, please cite:
