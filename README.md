@@ -1,5 +1,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/xqasem.svg)](https://pypi.org/project/xqasem/)
 
+[![PyPI Downloads](https://img.shields.io/pypi/dm/xqasem)](https://pypistats.org/packages/xqasem)
+
 # XQASem
 
 XQASem is a Python package for extracting predicate-centered question-answer structures from text. It currently includes presets for French, Russian, and Hebrew models hosted on HuggingFace.
